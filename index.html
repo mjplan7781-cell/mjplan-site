@@ -242,9 +242,9 @@ footer{padding:28px 0 48px;font-size:14px;color:var(--soft);border-top:1px solid
 footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:10px}
 </style>
 <section class="hero2" id="top"><div class="hv" id="hv">
-<div class="sl on"><div class="mz"><img src="img/case_golf_bulk.jpg" alt="손잡이에 로고를 인쇄한 골프우산 여러 개"><img src="img/case_school_handle.jpg" alt="로고를 레이저로 새긴 3단 우산 손잡이"><img src="img/soju_melona.jpg" alt="로고를 인쇄한 맥주잔 · 소주잔과 케이스"><img src="img/case_event_towel.jpg" alt="행사용으로 라벨을 단 투톤 타올"></div>
+<div class="sl on"><div class="mz"><img src="img/case_golf_bulk.jpg" alt="손잡이에 로고를 인쇄한 골프우산 여러 개"><img src="img/case_event_towel.jpg" alt="행사용으로 라벨을 단 투톤 타올"><img src="img/soju_melona.jpg" alt="로고를 인쇄한 맥주잔 · 소주잔과 케이스"><img src="img/case_school_handle.jpg" alt="로고를 레이저로 새긴 3단 우산 손잡이"></div>
 <div class="ht"><h1>우산 · 수건 · 술잔에 로고를 넣고,<br>케이스까지 만들어 보냅니다</h1></div></div>
-<div class="sl"><div class="mz"><img src="img/umb_laser_work.jpg" alt="우산 손잡이에 레이저 각인을 하는 작업" loading="lazy"><img src="img/case_packing.jpg" alt="작업장에서 상자에 담아 쌓아 둔 납품 제품" loading="lazy"><img src="img/case_city_case.jpg" alt="문구를 인쇄한 우산 케이스 상자들" loading="lazy"><img src="img/case_edu_handle.jpg" alt="로고를 칼라로 인쇄한 3단 우산 손잡이" loading="lazy"></div>
+<div class="sl"><div class="mz"><img src="img/case_packing.jpg" alt="작업장에서 상자에 담아 쌓아 둔 납품 제품" loading="lazy"><img src="img/umb_fab_color.jpg" alt="우산 원단에 칼라로 인쇄한 모습" loading="lazy"><img src="img/umb_laser_work.jpg" alt="우산 손잡이에 레이저 각인을 하는 작업" loading="lazy"><img src="img/case_edu_handle.jpg" alt="로고를 칼라로 인쇄한 3단 우산 손잡이" loading="lazy"></div>
 <div class="ht"><p class="hh">2012년부터 경기 안산에서<br>직접 인쇄하고 포장합니다</p></div></div>
 <div class="sl"><div class="mz"><img src="img/set_159_honeyd.jpg" alt="선물세트 159호" loading="lazy"><img src="img/set_umbtowel_nicklaus.jpg" alt="우산과 타올 선물 세트" loading="lazy"><img src="img/tumbler_locknlock.jpg" alt="로고를 넣은 텀블러" loading="lazy"><img src="img/goods_sojubox_428952.jpg" alt="소주잔 케이스 굿즈" loading="lazy"></div>
 <div class="ht"><p class="hh">시안부터 먼저 보여 드리고<br>확정한 뒤 제작합니다</p></div></div>
@@ -548,6 +548,12 @@ header .tel{display:none}
 #all{padding-bottom:clamp(72px,9vw,128px)}
 #itemList{align-items:flex-start}#itemList .item figure{display:block!important;width:auto!important}#itemList .item .tx{padding:0!important}
 @media(max-width:1000px){.sl::after{background:linear-gradient(180deg,rgba(14,17,28,.9),rgba(14,17,28,.78))}.mz{grid-template-columns:1fr 1fr}.wm{display:none}}
+.sl::after{background:linear-gradient(90deg,rgba(14,17,28,.97) 0,rgba(14,17,28,.93) 36%,rgba(14,17,28,.4) 56%,rgba(14,17,28,0) 76%)}
+.mz{overflow:hidden}.sl .mz img{transform:scale(1.001)}
+@media (prefers-reduced-motion:no-preference){.sl.on .mz img{animation:kb 7s ease-out both}.sl.on .mz img:nth-child(even){animation-name:kb2}}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}@keyframes kb2{from{transform:scale(1)}to{transform:scale(1.12)}}
+@media(max-width:1000px){.sl::after{background:linear-gradient(180deg,rgba(14,17,28,.9),rgba(14,17,28,.78))}}
+@media(min-width:1001px){.sl::after{background:linear-gradient(90deg,rgb(16,20,34) 0,rgb(16,20,34) 40%,rgba(16,20,34,.55) 52%,rgba(16,20,34,0) 70%)}}
 
 </style>
 <script>
