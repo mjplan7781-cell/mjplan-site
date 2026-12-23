@@ -242,11 +242,11 @@ footer{padding:28px 0 48px;font-size:14px;color:var(--soft);border-top:1px solid
 footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:10px}
 </style>
 <section class="hero2" id="top"><div class="hv" id="hv">
-<div class="sl on"><div class="mz"><img src="img/case_golf_bulk.jpg" alt="손잡이에 로고를 인쇄한 골프우산 여러 개"><img src="img/case_event_towel.jpg" alt="행사용으로 라벨을 단 투톤 타올"><img src="img/soju_melona.jpg" alt="로고를 인쇄한 맥주잔 · 소주잔과 케이스"><img src="img/case_school_handle.jpg" alt="로고를 레이저로 새긴 3단 우산 손잡이"></div>
+<div class="sl on"><div class="ph0" aria-hidden="true"><i></i></div>
 <div class="ht"><p class="who">판촉물다있어 MJ기획 · 경기 안산 판촉물 · 기념품 주문제작</p><h1>우산 · 수건 · 술잔에 로고를 넣고,<br>케이스까지 만들어 보냅니다</h1></div></div>
-<div class="sl"><div class="mz"><img src="img/case_packing.jpg" alt="작업장에서 상자에 담아 쌓아 둔 납품 제품" loading="lazy"><img src="img/umb_fab_color.jpg" alt="우산 원단에 칼라로 인쇄한 모습" loading="lazy"><img src="img/umb_laser_work.jpg" alt="우산 손잡이에 레이저 각인을 하는 작업" loading="lazy"><img src="img/case_edu_handle.jpg" alt="로고를 칼라로 인쇄한 3단 우산 손잡이" loading="lazy"></div>
+<div class="sl"><div class="ph0" aria-hidden="true"><i></i></div>
 <div class="ht"><p class="hh">2012년부터 경기 안산에서<br>직접 인쇄하고 포장합니다</p></div></div>
-<div class="sl"><div class="mz"><img src="img/set_159_honeyd.jpg" alt="선물세트 159호" loading="lazy"><img src="img/set_umbtowel_nicklaus.jpg" alt="우산과 타올 선물 세트" loading="lazy"><img src="img/tumbler_locknlock.jpg" alt="로고를 넣은 텀블러" loading="lazy"><img src="img/goods_sojubox_428952.jpg" alt="소주잔 케이스 굿즈" loading="lazy"></div>
+<div class="sl"><div class="ph0" aria-hidden="true"><i></i></div>
 <div class="ht"><p class="hh">시안부터 먼저 보여 드리고<br>확정한 뒤 제작합니다</p></div></div>
 <a class="plus" href="https://pf.kakao.com/_PGxkxku/chat"><i aria-hidden="true"></i><span>카톡으로 견적 묻기</span></a>
 <div class="dots" role="group" aria-label="머리 사진 넘기기"><button type="button" aria-label="1번째 사진" aria-current="true"></button><button type="button" aria-label="2번째 사진"></button><button type="button" aria-label="3번째 사진"></button></div>
@@ -261,7 +261,7 @@ footer .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:10px}
 <div class="sl1"><p class="dsp" translate="no">Since 2012</p>
 <p class="ld">경기 안산에서 판촉물과 기념품을 주문제작해 왔습니다. 제품 고르기부터 인쇄, 선물 케이스까지 한 곳에서 맡아 합니다.</p>
 <a class="plus dk" href="#about"><i aria-hidden="true"></i><span>회사 정보 보기</span></a></div>
-<figure class="sf"><img width="720" height="720" src="img/umb_laser_work.jpg" alt="우산 손잡이에 로고를 레이저로 새기는 작업" loading="lazy"></figure>
+<div class="sf ph1" aria-hidden="true"><i></i></div>
 <ul class="stat">
 <li><span>작업장에 직접 갖춘</span><b>인쇄 · 가공 장비 <em>6가지</em></b></li>
 <li><span>공공기관 우선구매 대상</span><b><em>여성기업</em></b></li>
@@ -563,6 +563,16 @@ header .tel{display:none}
 .steps li b{order:2;z-index:1}.steps li h3{order:3}.steps li p{order:4}
 @media(max-width:1000px){.steps li{grid-template-columns:1fr;justify-items:start;text-align:left;gap:0}.steps li img{max-width:360px}.steps li::before{display:none}.steps li b{grid-row:auto}.steps li h3{margin:12px 0 4px}}
 .steps li{align-content:start}
+/* 사진 자리(대표 사진 받기 전) */
+.ph0{position:absolute;inset:0;background:linear-gradient(115deg,#1a2238 0,#1f2a4d 42%,#dfe3ec 42.1%,#eef0f5 100%)}
+.ph0 i,.ph1 i{position:absolute;inset:28px;border:1.5px dashed rgba(29,43,87,.28);border-radius:22px}
+.ph0 i{left:calc(42% + 40px)}
+.sl::after{display:none}
+.ph1{position:relative;aspect-ratio:4/5;border-radius:32px;background:var(--band);transform:rotate(-5deg)}
+@media(max-width:1000px){.ph0{background:linear-gradient(180deg,#1a2238,#1f2a4d)}.ph0 i{display:none}.ph1{transform:none;aspect-ratio:16/10}}
+.ph0{background:linear-gradient(100deg,#1a2238 0,#1f2a4d 57%,#dfe3ec 57.1%,#eef0f5 100%)}
+.ph0 i{left:calc(60% + 30px)}
+@media(max-width:1000px){.ph0{background:linear-gradient(180deg,#1a2238,#1f2a4d)}}
 
 </style>
 <script>
